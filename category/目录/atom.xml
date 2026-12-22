@@ -128,6 +128,9 @@
 &lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2026/03/10/aicompile06/&#34;&gt;【AI 编译】多级流水线 Tile 调度策略&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2026/12/22/aicompile09/&#34;&gt;【AI 编译】NPU 编译器为什么偏爱 NHWC 布局&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2024/06/10/deployTVM/&#34;&gt;【TVM】C++ 部署运行 TVM&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
