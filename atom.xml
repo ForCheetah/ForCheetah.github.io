@@ -32,25 +32,9 @@
     <category term="MLIR" />
     <entry>
         <id>https://forcheetah.github.io/2026/12/22/aicompile09/</id>
-        <title></title>
+        <title>【AI编译】NPU 编译器为什么偏爱 NHWC 布局</title>
         <link rel="alternate" href="https://forcheetah.github.io/2026/12/22/aicompile09/"/>
-        <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;hr&gt;
-&lt;p&gt;title : 【AI 编译】NPU 编译器为什么偏爱 NHWC 布局&lt;/p&gt;
-&lt;p&gt;data: 2026-12-22 23:52:00&lt;/p&gt;
-&lt;p&gt;sticky  : false&lt;br&gt;
-tags:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;compile&lt;/li&gt;
-&lt;li&gt;AI&lt;br&gt;
-categories:
-&lt;ul&gt;
-&lt;li&gt;[compile]&lt;br&gt;
-audio: false&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h1 id=&#34;npu-编译器为什么偏爱-nhwc-布局从硬件微架构到图级编译优化的系统解析&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#npu-编译器为什么偏爱-nhwc-布局从硬件微架构到图级编译优化的系统解析&#34;&gt;#&lt;/a&gt; NPU 编译器为什么偏爱 NHWC 布局？—— 从硬件微架构到图级编译优化的系统解析&lt;/h1&gt;
+        <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;npu-编译器为什么偏爱-nhwc-布局从硬件微架构到图级编译优化的系统解析&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#npu-编译器为什么偏爱-nhwc-布局从硬件微架构到图级编译优化的系统解析&#34;&gt;#&lt;/a&gt; NPU 编译器为什么偏爱 NHWC 布局？—— 从硬件微架构到图级编译优化的系统解析&lt;/h1&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;导读&lt;/strong&gt;：在深度学习工程实践中，一个常见的现象是：算法工程师在 PyTorch 或 ONNX 中定义视觉与多模态模型时，默认采用  &lt;code&gt;NCHW&lt;/code&gt;  布局；但当模型进入面向 NPU、TPU 或现代 GPU Tensor Core 的深度学习编译器后，编译器往往大费周章地将计算图转换为  &lt;code&gt;NHWC&lt;/code&gt; （或通道分块形式）。为什么硬件与编译器如此偏爱  &lt;code&gt;NHWC&lt;/code&gt; ？这并非编码习惯之争，而是由&lt;strong&gt;物理内存的一维线性本质、矩阵乘累加阵列的并行维度、片上 SRAM 的突发带宽以及空间分块（Spatial Tiling）的连续性定律&lt;/strong&gt;共同决定的工程必然。&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -361,6 +345,8 @@ RGB 输入图像只有  &lt;code&gt;$C = 3$&lt;/code&gt;  个通道。在  &lt;c
 &lt;h1 id=&#34;后记&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#后记&#34;&gt;#&lt;/a&gt; 后记&lt;/h1&gt;
 &lt;figure class=&#34;highlight txt&#34;&gt;&lt;figcaption data-lang=&#34;txt&#34;&gt;&lt;/figcaption&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td data-num=&#34;1&#34;&gt;&lt;/td&gt;&lt;td&gt;&lt;pre&gt;诸君，希望我们“睡大觉理论”是正确的！！！&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/figure&gt;&lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，并指明哪一篇博客，看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
+        <category term="AI" />
+        <category term="compile" />
         <updated>2026-12-22T15:50:41.088Z</updated>
     </entry>
     <entry>
