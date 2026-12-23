@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sun, 16 Jun 2024 20:28:49 +0800</pubDate>
-        <lastBuildDate>Sun, 16 Jun 2024 20:28:49 +0800</lastBuildDate>
+        <pubDate>Thu, 06 Jun 2024 20:17:00 +0800</pubDate>
+        <lastBuildDate>Thu, 06 Jun 2024 20:17:00 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -34,13 +34,13 @@
         <category>zatan</category>
         <category>MLIR</category>
         <item>
-            <guid isPermalink="true">https://forcheetah.github.io/2024/06/16/engine2/</guid>
+            <guid isPermalink="true">https://forcheetah.github.io/2024/06/06/engine2/</guid>
             <title>【推理引擎】常见AI推理框架</title>
-            <link>https://forcheetah.github.io/2024/06/16/engine2/</link>
+            <link>https://forcheetah.github.io/2024/06/06/engine2/</link>
             <category>accelerate</category>
             <category>tengine</category>
             <category>ncnn</category>
-            <pubDate>Sun, 16 Jun 2024 20:28:49 +0800</pubDate>
+            <pubDate>Thu, 06 Jun 2024 20:17:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;昇腾&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#昇腾&#34;&gt;#&lt;/a&gt; 昇腾&lt;/h1&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; data-src=&#34;1718540428003.jpg&#34; alt=&#34;shengteng&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.hiascend.com/zh/document&#34;&gt;昇腾官方文档&lt;/a&gt;&lt;/p&gt;
@@ -100,7 +100,7 @@
             <category>conv</category>
             <category>tengine</category>
             <category>ncnn</category>
-            <pubDate>Thu, 30 May 2024 21:44:20 +0800</pubDate>
+            <pubDate>Thu, 30 May 2024 21:16:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;本文讨论了 ncnn 和 tengine 两个框架在量化推理上的逻辑，并比较了它们之间的区别与联系，以及一点自己的思考。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;风雨送春归，飞雪迎春到。&lt;br&gt;

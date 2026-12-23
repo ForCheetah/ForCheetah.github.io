@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sun, 21 Jun 2026 01:06:28 +0800</pubDate>
-        <lastBuildDate>Sun, 21 Jun 2026 01:06:28 +0800</lastBuildDate>
+        <pubDate>Sun, 21 Jun 2026 00:58:00 +0800</pubDate>
+        <lastBuildDate>Sun, 21 Jun 2026 00:58:00 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2026/06/21/triton01/</link>
             <category>AI</category>
             <category>triton</category>
-            <pubDate>Sun, 21 Jun 2026 01:06:28 +0800</pubDate>
+            <pubDate>Sun, 21 Jun 2026 00:58:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇介绍 Triton 实现的矩阵乘运算。本文结合 Triton 官方文档和官方 triton 矩阵乘实现方式，以绘图的方式介绍其加速算法和原理。比这对 NVIDIA GPU 架构理解尚浅，肯定存在理解偏差和错误，请批判性阅读，互相学习。&lt;/p&gt;
 &lt;p&gt;参考  &lt;a href=&#34;https://triton-lang.cn/main/index.html&#34;&gt;Triton 中文官方文档&lt;/a&gt;、&lt;a href=&#34;https://triton-lang.cn/main/getting-started/tutorials/03-matrix-multiplication.html&#34;&gt;Triron 矩阵乘实现方式&lt;/a&gt;&lt;/p&gt;

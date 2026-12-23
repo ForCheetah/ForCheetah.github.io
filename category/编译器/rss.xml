@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sun, 10 Aug 2025 23:16:48 +0800</pubDate>
-        <lastBuildDate>Sun, 10 Aug 2025 23:16:48 +0800</lastBuildDate>
+        <pubDate>Sun, 10 Aug 2025 23:13:15 +0800</pubDate>
+        <lastBuildDate>Sun, 10 Aug 2025 23:13:15 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -38,7 +38,7 @@
             <title>【脉动阵列】脉动阵列类型</title>
             <link>https://forcheetah.github.io/2025/08/10/compile04/</link>
             <category>compiler</category>
-            <pubDate>Sun, 10 Aug 2025 23:16:48 +0800</pubDate>
+            <pubDate>Sun, 10 Aug 2025 23:13:15 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章简单总结脉动阵列加速矩阵运算的类型。&lt;/p&gt;
 &lt;p&gt;网上相关资料较多，可以自行搜索。&lt;/p&gt;
@@ -63,7 +63,7 @@
             <title>【编译器】使用llvm编译自定义语言【3】编译 object</title>
             <link>https://forcheetah.github.io/2025/03/28/compile03/</link>
             <category>compiler</category>
-            <pubDate>Fri, 28 Mar 2025 21:58:41 +0800</pubDate>
+            <pubDate>Fri, 28 Mar 2025 20:50:10 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇是使用 llvm 编译自定义语言的第三篇。第一篇&lt;a href=&#34;https://forcheetah.github.io/2025/03/13/compile01/&#34;&gt;【编译器】使用 llvm 编译自定义语言【1】构建 AST&lt;/a&gt; 文章自顶向下介绍了抽象语法树 AST 的构建过程，第二篇&lt;a href=&#34;https://forcheetah.github.io/2025/03/20/compile02/&#34;&gt;【编译器】使用 llvm 编译自定义语言【2】转 llvm IR&lt;/a&gt; 文章介绍将抽象语法树 AST 转化为 llvm IR 的过程。本篇将简单介绍，如何将前述得到的 llvm IR 编译成 Object 。所使用代码例子来自 LLVM 官方教程&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;
 &lt;p&gt;本篇介绍无法代替官方教程，感兴趣请参考&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;
@@ -103,7 +103,7 @@
             <title>【编译器】使用llvm编译自定义语言【2】转llvm IR</title>
             <link>https://forcheetah.github.io/2025/03/20/compile02/</link>
             <category>compiler</category>
-            <pubDate>Thu, 20 Mar 2025 19:41:57 +0800</pubDate>
+            <pubDate>Thu, 20 Mar 2025 19:33:10 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇是使用 llvm 编译自定义语言的第二篇。前一篇&lt;a href=&#34;https://forcheetah.github.io/2025/03/13/compile01/&#34;&gt;【编译器】使用 llvm 编译自定义语言【1】&lt;/a&gt;文章自顶向下介绍了抽象语法树 AST 的构建过程，本篇接续上一篇，介绍将抽象语法树 AST 转化为 llvm IR 的过程。所使用代码例子来自 LLVM 官方教程&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;
 &lt;p&gt;代码请于&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt; 下载。本篇介绍无法代替官方教程，感兴趣请参考&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;
@@ -152,11 +152,11 @@
 &lt;/body&gt;&lt;/html&gt; ]]></description>
         </item>
         <item>
-            <guid isPermalink="true">https://forcheetah.github.io/2025/03/13/compile01/</guid>
+            <guid isPermalink="true">https://forcheetah.github.io/2024/03/13/compile01/</guid>
             <title>【编译器】使用llvm编译自定义语言【1】构建AST</title>
-            <link>https://forcheetah.github.io/2025/03/13/compile01/</link>
+            <link>https://forcheetah.github.io/2024/03/13/compile01/</link>
             <category>compiler</category>
-            <pubDate>Thu, 13 Mar 2025 19:25:46 +0800</pubDate>
+            <pubDate>Wed, 13 Mar 2024 19:08:10 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇介绍如何使用 LLVM 编译自定义语言。使用的是 LLVM 官方例子&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。官方例子采用自底向上的方式详细讲述了自定义万花筒语言通过 llvm 编译的过程，但是自底向上较难理解，过程较长。本篇将自上而下地、简要地介绍如何将自定义语言转换为 llvm IR，实现编译的。&lt;/p&gt;
 &lt;p&gt;尽管官方用例非常详细，笔者在阅读的时候仍然感到内容多，较 “散”，难以把握。每当这时候我会选择从上而下，整理归类，最后发现知识就具象化了。本篇介绍无法代替官方教程，感兴趣请参考&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;

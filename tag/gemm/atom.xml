@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;gemm&#34; tag</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2024-12-24T12:44:31.294Z</updated>
+    <updated>2024-12-24T12:34:15.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -131,7 +131,7 @@ mat.channel(1).row(1) -&amp;gt; address of c1h1w0
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="conv" />
         <category term="gemm" />
-        <updated>2024-12-24T12:44:31.294Z</updated>
+        <updated>2024-12-24T12:34:15.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/12/20/conv5/</id>
@@ -176,6 +176,6 @@ mat.channel(1).row(1) -&amp;gt; address of c1h1w0
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="conv" />
         <category term="gemm" />
-        <updated>2024-12-20T14:06:41.237Z</updated>
+        <updated>2024-12-20T13:53:15.000Z</updated>
     </entry>
 </feed>

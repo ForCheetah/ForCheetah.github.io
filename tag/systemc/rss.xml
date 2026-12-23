@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sat, 23 Aug 2025 16:15:08 +0800</pubDate>
-        <lastBuildDate>Sat, 23 Aug 2025 16:15:08 +0800</lastBuildDate>
+        <pubDate>Sat, 23 Aug 2025 16:14:25 +0800</pubDate>
+        <lastBuildDate>Sat, 23 Aug 2025 16:14:25 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2025/08/23/problem4/</link>
             <category>Linux</category>
             <category>systemc</category>
-            <pubDate>Sat, 23 Aug 2025 16:15:08 +0800</pubDate>
+            <pubDate>Sat, 23 Aug 2025 16:14:25 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;本文为 SystemC 实现寄存器来同步的建模方法。&lt;/p&gt;
 &lt;h1 id=&#34;应用场景&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#应用场景&#34;&gt;#&lt;/a&gt; 应用场景&lt;/h1&gt;
 &lt;p&gt;仿真时可能有类似这样的需求：&lt;br&gt;
@@ -79,7 +79,7 @@ Simulation finished at 15 ns
             <link>https://forcheetah.github.io/2024/07/05/problem3/</link>
             <category>Linux</category>
             <category>systemc</category>
-            <pubDate>Fri, 05 Jul 2024 22:08:31 +0800</pubDate>
+            <pubDate>Fri, 05 Jul 2024 21:58:25 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;介绍&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#介绍&#34;&gt;#&lt;/a&gt; 介绍&lt;/h1&gt;
 &lt;p&gt;本文为实现 SystemC 响应异步事件 解决方案。&lt;/p&gt;
 &lt;p&gt;应用场景：&lt;/p&gt;

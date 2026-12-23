@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;量化&#34; category</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2025-01-03T13:12:09.420Z</updated>
+    <updated>2024-12-24T12:34:15.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -31,9 +31,9 @@
     <category term="zatan" />
     <category term="MLIR" />
     <entry>
-        <id>https://forcheetah.github.io/2025/01/03/quanti01/</id>
+        <id>https://forcheetah.github.io/2024/12/24/quanti01/</id>
         <title>【量化】连续卷积层首尾量化的可行性</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2025/01/03/quanti01/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2024/12/24/quanti01/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章探讨一下连续卷积层首尾量化的可行性。连续卷积指的是神经网络模型中接连出现若干个卷积 layer，中间没有 pooling、FC 等其他 layer；首尾量化指的是只在首端量化，仅在尾端反量化，中间不添加量化反量化操作。探索连续卷积层首尾量化的可行性，目的是试图降低每一层都进行繁杂的量化反量化运算的时间消耗。在上一篇文章&lt;a href=&#34;https://forcheetah.github.io/2024/05/30/engine1/&#34;&gt;【推理引擎】NCNN 和 Tengine 量化推理逻辑对比&lt;/a&gt; 中提到了这个想法，本篇文章将通过公式演算和代码仿真的方式探索其可行性。&lt;/p&gt;
 &lt;p&gt;作为初学者，错误在所难免，还望不吝赐教。&lt;/p&gt;
@@ -104,6 +104,6 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="conv" />
         <category term="quantize" />
-        <updated>2025-01-03T13:12:09.420Z</updated>
+        <updated>2024-12-24T12:34:15.000Z</updated>
     </entry>
 </feed>

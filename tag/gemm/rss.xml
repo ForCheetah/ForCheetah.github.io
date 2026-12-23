@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Tue, 24 Dec 2024 20:44:31 +0800</pubDate>
-        <lastBuildDate>Tue, 24 Dec 2024 20:44:31 +0800</lastBuildDate>
+        <pubDate>Tue, 24 Dec 2024 20:34:15 +0800</pubDate>
+        <lastBuildDate>Tue, 24 Dec 2024 20:34:15 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2024/12/24/conv6/</link>
             <category>conv</category>
             <category>gemm</category>
-            <pubDate>Tue, 24 Dec 2024 20:44:31 +0800</pubDate>
+            <pubDate>Tue, 24 Dec 2024 20:34:15 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章梳理内存对齐的相关概念和知识，并借上一篇文章&lt;a href=&#34;https://forcheetah.github.io/2024/12/20/conv5/&#34;&gt;《【Gemm】Gemm 计算加速》&lt;/a&gt; 来简单探讨一下内存排布对计算加速的重要作用。&lt;/p&gt;
 &lt;p&gt;本篇文章参考和引用了 &lt;a href=&#34;https://github.com/Tencent/ncnn&#34;&gt;《nihui 大佬的 ncnn 工程》&lt;/a&gt;，&lt;a href=&#34;https://zhuanlan.zhihu.com/p/336359747?utm_id=0&#34;&gt;《ncnn 初探二：图解 ncnn::Mat 的内存排布》&lt;/a&gt;，&lt;a href=&#34;https://github.com/Tencent/ncnn/issues/334&#34;&gt;关于 mat 中 data 的内存排列问题&lt;/a&gt;，&lt;a href=&#34;https://zhuanlan.zhihu.com/p/632640984&#34;&gt;《Linux 内核：内存管理 —— 内存对齐》&lt;/a&gt;等，并询问过大语言模型通义千问、文心一言等。如有不清楚的地方可以点击链接查阅。&lt;/p&gt;
@@ -142,7 +142,7 @@ mat.channel(1).row(1) -&amp;gt; address of c1h1w0
             <link>https://forcheetah.github.io/2024/12/20/conv5/</link>
             <category>conv</category>
             <category>gemm</category>
-            <pubDate>Fri, 20 Dec 2024 22:06:41 +0800</pubDate>
+            <pubDate>Fri, 20 Dec 2024 21:53:15 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章简单介绍矩阵乘的加速方法，以学习算子加速需要注意的方面。想要学习更多内容可以参考&lt;a href=&#34;https://zhuanlan.zhihu.com/p/65436463&#34;&gt;《OpenBLAS gemm 从零入门》&lt;/a&gt;，&lt;a href=&#34;https://github.com/flame/blislab&#34;&gt;《BLISlab: A Sandbox for Optimizing GEMM》&lt;/a&gt;，&lt;a href=&#34;https://mp.weixin.qq.com/s/w0YCm8TEPxFg0CR6g4A28w&#34;&gt;道阻且长_再探矩阵乘法优化&lt;/a&gt;，&lt;a href=&#34;https://github.com/BBuf/how-to-optimize-gemm&#34;&gt;《How To Optimize GEMM》&lt;/a&gt;等项目或文章。&lt;/p&gt;
 &lt;p&gt;作为初学者，错误在所难免，还望不吝赐教。&lt;/p&gt;

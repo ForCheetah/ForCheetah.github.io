@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sun, 01 Feb 2026 21:47:17 +0800</pubDate>
-        <lastBuildDate>Sun, 01 Feb 2026 21:47:17 +0800</lastBuildDate>
+        <pubDate>Sun, 01 Feb 2026 21:40:00 +0800</pubDate>
+        <lastBuildDate>Sun, 01 Feb 2026 21:40:00 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2026/02/01/CUDA03/</link>
             <category>CUDA</category>
             <category>AI</category>
-            <pubDate>Sun, 01 Feb 2026 21:47:17 +0800</pubDate>
+            <pubDate>Sun, 01 Feb 2026 21:40:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇介绍 GPU 的内存使用，主要是全局内存的合并内存访问，和共享内存的 bank 冲突。资料来源于 &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。本文会比官网教程简洁一些，去掉一些我不太感兴趣的内容（任性）。&lt;/p&gt;
 &lt;p&gt;参考  &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。&lt;/p&gt;
@@ -112,7 +112,7 @@ GPU 的 share memory 有 32 个 bank，每个 bank 的 cache line 长度为 4 �
             <link>https://forcheetah.github.io/2026/01/16/CUDA02/</link>
             <category>CUDA</category>
             <category>AI</category>
-            <pubDate>Fri, 16 Jan 2026 22:19:44 +0800</pubDate>
+            <pubDate>Fri, 16 Jan 2026 22:20:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇是介绍 GPU 的存储硬件。资料来源于 &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。本文会比官网教程简洁一些，去掉一些我不太感兴趣的内容（任性）。&lt;/p&gt;
 &lt;p&gt;参考  &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。&lt;/p&gt;
@@ -209,7 +209,7 @@ GPU 的 share memory 有 32 个 bank，每个 bank 的 cache line 长度为 4 �
             <link>https://forcheetah.github.io/2026/01/16/CUDA01/</link>
             <category>CUDA</category>
             <category>AI</category>
-            <pubDate>Fri, 16 Jan 2026 22:14:58 +0800</pubDate>
+            <pubDate>Fri, 16 Jan 2026 22:09:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇是介绍 CUDA C++ 的第一篇。资料来源于 &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。本文会比官网教程简洁一些，去掉一些我不太感兴趣的内容（任性）。&lt;/p&gt;
 &lt;p&gt;参考  &lt;a href=&#34;https://docs.nvidia.com/cuda/cuda-programming-guide/contents.html&#34;&gt;官网 CUDA Programming Guide&lt;/a&gt;。&lt;/p&gt;

@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;cuda&#34; tag</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2026-02-01T13:47:17.043Z</updated>
+    <updated>2026-02-01T13:40:00.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -101,7 +101,7 @@ GPU 的 share memory 有 32 个 bank，每个 bank 的 cache line 长度为 4 �
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="CUDA" />
         <category term="AI" />
-        <updated>2026-02-01T13:47:17.043Z</updated>
+        <updated>2026-02-01T13:40:00.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2026/01/16/CUDA02/</id>
@@ -198,7 +198,7 @@ GPU 的 share memory 有 32 个 bank，每个 bank 的 cache line 长度为 4 �
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="CUDA" />
         <category term="AI" />
-        <updated>2026-01-16T14:19:44.696Z</updated>
+        <updated>2026-01-16T14:20:00.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2026/01/16/CUDA01/</id>
@@ -250,6 +250,6 @@ GPU 的 share memory 有 32 个 bank，每个 bank 的 cache line 长度为 4 �
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="CUDA" />
         <category term="AI" />
-        <updated>2026-01-16T14:14:58.167Z</updated>
+        <updated>2026-01-16T14:09:00.000Z</updated>
     </entry>
 </feed>

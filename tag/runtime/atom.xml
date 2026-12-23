@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;runtime&#34; tag</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2024-06-18T13:01:39.606Z</updated>
+    <updated>2024-06-18T13:08:05.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -138,7 +138,7 @@ for rank in ranks[0:5]:
         <category term="cmake" />
         <category term="runtime" />
         <category term="tvm" />
-        <updated>2024-06-18T13:01:39.606Z</updated>
+        <updated>2024-06-18T13:08:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/06/10/deployTVM/</id>
@@ -184,6 +184,6 @@ for rank in ranks[0:5]:
         <category term="cmake" />
         <category term="runtime" />
         <category term="tvm" />
-        <updated>2024-06-10T11:47:15.090Z</updated>
+        <updated>2024-06-10T11:50:05.000Z</updated>
     </entry>
 </feed>

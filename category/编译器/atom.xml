@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;编译器&#34; category</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2025-08-10T15:16:48.217Z</updated>
+    <updated>2025-08-10T15:13:15.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -53,7 +53,7 @@
 &lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，并指明哪一篇博客，我看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compiler" />
-        <updated>2025-08-10T15:16:48.217Z</updated>
+        <updated>2025-08-10T15:13:15.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2025/03/28/compile03/</id>
@@ -93,7 +93,7 @@
 &lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，我看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compiler" />
-        <updated>2025-03-28T13:58:41.111Z</updated>
+        <updated>2025-03-28T12:50:10.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2025/03/20/compile02/</id>
@@ -146,12 +146,12 @@
 &lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，并指明哪一篇博客，我看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compiler" />
-        <updated>2025-03-20T11:41:57.286Z</updated>
+        <updated>2025-03-20T11:33:10.000Z</updated>
     </entry>
     <entry>
-        <id>https://forcheetah.github.io/2025/03/13/compile01/</id>
+        <id>https://forcheetah.github.io/2024/03/13/compile01/</id>
         <title>【编译器】使用llvm编译自定义语言【1】构建AST</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2025/03/13/compile01/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2024/03/13/compile01/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇介绍如何使用 LLVM 编译自定义语言。使用的是 LLVM 官方例子&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。官方例子采用自底向上的方式详细讲述了自定义万花筒语言通过 llvm 编译的过程，但是自底向上较难理解，过程较长。本篇将自上而下地、简要地介绍如何将自定义语言转换为 llvm IR，实现编译的。&lt;/p&gt;
 &lt;p&gt;尽管官方用例非常详细，笔者在阅读的时候仍然感到内容多，较 “散”，难以把握。每当这时候我会选择从上而下，整理归类，最后发现知识就具象化了。本篇介绍无法代替官方教程，感兴趣请参考&lt;a href=&#34;https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html&#34;&gt; My First Language Frontend with LLVM Tutorial&lt;/a&gt;。&lt;/p&gt;
@@ -203,6 +203,6 @@
 &lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，并指明哪一篇博客，我看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compiler" />
-        <updated>2025-03-13T11:25:46.554Z</updated>
+        <updated>2024-03-13T11:08:10.000Z</updated>
     </entry>
 </feed>

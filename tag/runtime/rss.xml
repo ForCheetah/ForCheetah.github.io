@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Tue, 18 Jun 2024 21:01:39 +0800</pubDate>
-        <lastBuildDate>Tue, 18 Jun 2024 21:01:39 +0800</lastBuildDate>
+        <pubDate>Tue, 18 Jun 2024 21:08:05 +0800</pubDate>
+        <lastBuildDate>Tue, 18 Jun 2024 21:08:05 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -40,7 +40,7 @@
             <category>cmake</category>
             <category>runtime</category>
             <category>tvm</category>
-            <pubDate>Tue, 18 Jun 2024 21:01:39 +0800</pubDate>
+            <pubDate>Tue, 18 Jun 2024 21:08:05 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇博客提供简单的 Python 脚本代码，实现 onnx 模型转换编译，保存为 TVM 的  &lt;code&gt;.so .params .json&lt;/code&gt;  文件 。&lt;/p&gt;
 &lt;blockquote&gt;
@@ -150,7 +150,7 @@ for rank in ranks[0:5]:
             <category>cmake</category>
             <category>runtime</category>
             <category>tvm</category>
-            <pubDate>Mon, 10 Jun 2024 19:47:15 +0800</pubDate>
+            <pubDate>Mon, 10 Jun 2024 19:50:05 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇博客主要介绍如何通过 G++ 编译器编译 C++ 代码，部署 TVM。&lt;/p&gt;
 &lt;blockquote&gt;

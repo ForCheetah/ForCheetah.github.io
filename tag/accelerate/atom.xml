@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;accelerate&#34; tag</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2024-07-07T12:57:48.314Z</updated>
+    <updated>2024-07-17T12:59:15.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -31,9 +31,9 @@
     <category term="zatan" />
     <category term="MLIR" />
     <entry>
-        <id>https://forcheetah.github.io/2024/07/07/conv4/</id>
+        <id>https://forcheetah.github.io/2024/07/17/conv4/</id>
         <title>【Winograd】卷积加速算法原理及实现</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2024/07/07/conv4/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2024/07/17/conv4/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;算法原理&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#算法原理&#34;&gt;#&lt;/a&gt; 算法原理&lt;/h1&gt;
 &lt;p&gt;算法原理还没写，预计将来补上。可以在网络上搜索算法原理。&lt;/p&gt;
 &lt;h1 id=&#34;代码实现&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#代码实现&#34;&gt;#&lt;/a&gt; 代码实现&lt;/h1&gt;
@@ -44,12 +44,12 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="accelerate" />
         <category term="conv" />
-        <updated>2024-07-07T12:57:48.314Z</updated>
+        <updated>2024-07-17T12:59:15.000Z</updated>
     </entry>
     <entry>
-        <id>https://forcheetah.github.io/2024/06/16/engine2/</id>
+        <id>https://forcheetah.github.io/2024/06/06/engine2/</id>
         <title>【推理引擎】常见AI推理框架</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2024/06/16/engine2/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2024/06/06/engine2/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;昇腾&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#昇腾&#34;&gt;#&lt;/a&gt; 昇腾&lt;/h1&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; data-src=&#34;1718540428003.jpg&#34; alt=&#34;shengteng&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.hiascend.com/zh/document&#34;&gt;昇腾官方文档&lt;/a&gt;&lt;/p&gt;
@@ -103,7 +103,7 @@
         <category term="accelerate" />
         <category term="tengine" />
         <category term="ncnn" />
-        <updated>2024-06-16T12:28:49.173Z</updated>
+        <updated>2024-06-06T12:17:00.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/05/30/engine1/</id>
@@ -225,7 +225,7 @@ ncnn 是一个为手机端极致优化的高性能神经网络前向计算框架
         <category term="conv" />
         <category term="tengine" />
         <category term="ncnn" />
-        <updated>2024-05-30T13:44:20.534Z</updated>
+        <updated>2024-05-30T13:16:00.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/05/24/tvm1/</id>
@@ -296,7 +296,7 @@ Compute definitions and backend schedules for standard neural network operators.
         <category term="accelerate" />
         <category term="conv" />
         <category term="tvm" />
-        <updated>2024-05-24T14:49:36.319Z</updated>
+        <updated>2024-05-24T14:10:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/05/24/category/</id>
@@ -588,7 +588,7 @@ Compute definitions and backend schedules for standard neural network operators.
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="accelerate" />
         <category term="conv" />
-        <updated>2024-05-24T13:25:53.973Z</updated>
+        <updated>2024-05-24T13:13:24.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/05/23/conv2/</id>
@@ -707,12 +707,12 @@ Keras：Keras 本身是一个高级 API，集成到 Tensorflow 之后跟随 tens
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="accelerate" />
         <category term="conv" />
-        <updated>2024-05-23T12:12:27.275Z</updated>
+        <updated>2024-05-23T12:20:15.000Z</updated>
     </entry>
     <entry>
-        <id>https://forcheetah.github.io/2024/05/23/conv1/</id>
+        <id>https://forcheetah.github.io/2024/05/15/conv1/</id>
         <title>【Im2Col】卷积加速算法【1】 NCHW</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2024/05/23/conv1/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2024/05/15/conv1/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;本文为最基本的 Im2Col 算法的原理及实现。&lt;br&gt;
 加速算法道阻且长，想要选择最优的算法，需要通盘考虑现实需求、软件算法、硬件支持，这就是 “坚持理论联系实际”。 所以这里只是对 Im2Col 算法最基本的原理探讨。&lt;br&gt;
 探索本就是由正确和错误交织而成，还望各位不吝赐教！&lt;/p&gt;
@@ -798,6 +798,6 @@ Keras：Keras 本身是一个高级 API，集成到 Tensorflow 之后跟随 tens
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="accelerate" />
         <category term="conv" />
-        <updated>2024-05-23T11:31:49.363Z</updated>
+        <updated>2024-05-15T11:27:15.000Z</updated>
     </entry>
 </feed>

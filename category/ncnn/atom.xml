@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;ncnn&#34; category</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2025-04-16T13:23:06.055Z</updated>
+    <updated>2025-03-20T11:33:10.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -31,9 +31,9 @@
     <category term="zatan" />
     <category term="MLIR" />
     <entry>
-        <id>https://forcheetah.github.io/2025/04/16/ncnn01/</id>
+        <id>https://forcheetah.github.io/2025/03/20/ncnn01/</id>
         <title>【NCNN】学习ncnn模型转换</title>
-        <link rel="alternate" href="https://forcheetah.github.io/2025/04/16/ncnn01/"/>
+        <link rel="alternate" href="https://forcheetah.github.io/2025/03/20/ncnn01/"/>
         <content type="html">&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇通过代码介绍 NCNN 的模型转换过程。模型转换过程逻辑简单，所以本篇文章只对关键节点进行介绍。&lt;a href=&#34;https://github.com/Tencent/ncnn&#34;&gt;NCNN 工程地址&lt;/a&gt;。&lt;/p&gt;
 &lt;p&gt;作为初学者，错误在所难免，还望不吝赐教。&lt;/p&gt;
@@ -75,6 +75,6 @@
 &lt;p&gt;本博客目前以及可预期的将来都不会支持评论功能。各位大侠如若有指教和问题，可以在我的 &lt;a href=&#34;https://github.com/ForCheetah/ForCheetah.github.io&#34;&gt;github 项目&lt;/a&gt; 或随便一个项目下提出 issue，并指明哪一篇博客，我看到一定及时回复！&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compiler" />
-        <updated>2025-04-16T13:23:06.055Z</updated>
+        <updated>2025-03-20T11:33:10.000Z</updated>
     </entry>
 </feed>

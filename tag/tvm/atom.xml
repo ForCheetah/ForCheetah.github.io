@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;tvm&#34; tag</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2024-10-31T13:11:09.160Z</updated>
+    <updated>2024-10-31T14:45:31.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -87,7 +87,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-31T13:11:09.160Z</updated>
+        <updated>2024-10-31T14:45:31.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/25/tvm06/</id>
@@ -135,7 +135,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-25T14:11:43.312Z</updated>
+        <updated>2024-10-25T13:55:31.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/22/tvm3.5/</id>
@@ -187,7 +187,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-22T11:48:24.954Z</updated>
+        <updated>2024-10-22T14:08:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/21/tvm04/</id>
@@ -228,7 +228,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-21T14:03:00.249Z</updated>
+        <updated>2024-10-21T13:55:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/17/tvm03/</id>
@@ -288,7 +288,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-17T12:03:36.801Z</updated>
+        <updated>2024-10-17T12:03:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/13/tvm02/</id>
@@ -342,7 +342,7 @@
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-13T12:29:30.047Z</updated>
+        <updated>2024-10-13T12:15:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/10/10/tvm01/</id>
@@ -408,7 +408,7 @@ Python 前端代码为 C++ API 和执行编译的驱动代码，提供 Python �
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="compile" />
         <category term="tvm" />
-        <updated>2024-10-10T12:12:43.910Z</updated>
+        <updated>2024-10-10T11:50:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/06/18/deployTVMPython/</id>
@@ -518,7 +518,7 @@ for rank in ranks[0:5]:
         <category term="cmake" />
         <category term="runtime" />
         <category term="tvm" />
-        <updated>2024-06-18T13:01:39.606Z</updated>
+        <updated>2024-06-18T13:08:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/06/10/deployTVM/</id>
@@ -564,7 +564,7 @@ for rank in ranks[0:5]:
         <category term="cmake" />
         <category term="runtime" />
         <category term="tvm" />
-        <updated>2024-06-10T11:47:15.090Z</updated>
+        <updated>2024-06-10T11:50:05.000Z</updated>
     </entry>
     <entry>
         <id>https://forcheetah.github.io/2024/05/24/tvm1/</id>
@@ -635,6 +635,6 @@ Compute definitions and backend schedules for standard neural network operators.
         <category term="accelerate" />
         <category term="conv" />
         <category term="tvm" />
-        <updated>2024-05-24T14:49:36.319Z</updated>
+        <updated>2024-05-24T14:10:05.000Z</updated>
     </entry>
 </feed>

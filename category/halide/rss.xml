@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Sat, 15 Nov 2025 12:00:44 +0800</pubDate>
-        <lastBuildDate>Sat, 15 Nov 2025 12:00:44 +0800</lastBuildDate>
+        <pubDate>Sat, 15 Nov 2025 11:57:00 +0800</pubDate>
+        <lastBuildDate>Sat, 15 Nov 2025 11:57:00 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2025/11/15/halide2/</link>
             <category>AI</category>
             <category>compile</category>
-            <pubDate>Sat, 15 Nov 2025 12:00:44 +0800</pubDate>
+            <pubDate>Sat, 15 Nov 2025 11:57:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章介绍 Halide 多级流水线调度优化策略。&lt;/p&gt;
 &lt;p&gt;本文来自于&lt;a href=&#34;https://halide-lang.org/docs/tutorial/lesson_08_scheduling_2.html&#34;&gt;《Halide 官方教程》&lt;/a&gt;，读者可以去阅读原文。所以看本文的价值在于？呃…… 是中文的？（但原文肯定更准确）更简洁？（也许是缺点）画图更清楚？（假的，因为官网图更好，还是动图，我不想画了）。所以我也不知道为啥一定要看这篇文章而不是原文，唯一好处是我挑出了重点？官方教程文章太多，我只挑其中几篇重点，这是第一篇，全当自己记录了。&lt;/p&gt;
@@ -122,7 +122,7 @@
             <link>https://forcheetah.github.io/2025/11/06/halide/</link>
             <category>AI</category>
             <category>compile</category>
-            <pubDate>Thu, 06 Nov 2025 21:52:47 +0800</pubDate>
+            <pubDate>Thu, 06 Nov 2025 21:52:00 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇文章介绍 Halide 的 Vectorize, parallelize, unroll , tile 等优化策略。&lt;/p&gt;
 &lt;p&gt;本文来自于&lt;a href=&#34;https://halide-lang.org/tutorials/tutorial_lesson_05_scheduling_1.html&#34;&gt;《Halide 官方教程》&lt;/a&gt;，读者可以去阅读原文。所以看本文的价值在于？呃…… 是中文的？（但原文肯定更准确）更简洁？（也许是缺点）画图更清楚？（假的，因为官网图更好，还是动图，我不想画了）。所以我也不知道为啥一定要看这篇文章而不是原文，唯一好处是我挑出了重点？官方教程文章太多，我只挑其中几篇重点，这是第一篇，全当自己记录了。&lt;/p&gt;

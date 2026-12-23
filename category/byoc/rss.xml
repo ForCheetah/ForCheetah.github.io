@@ -5,8 +5,8 @@
         <link>https://forcheetah.github.io</link>
         <description>有自己的博客很帅，但是我很懒，要命！！！</description>
         <language>en</language>
-        <pubDate>Mon, 06 Oct 2025 16:19:48 +0800</pubDate>
-        <lastBuildDate>Mon, 06 Oct 2025 16:19:48 +0800</lastBuildDate>
+        <pubDate>Mon, 06 Oct 2025 16:17:22 +0800</pubDate>
+        <lastBuildDate>Mon, 06 Oct 2025 16:17:22 +0800</lastBuildDate>
         <category>Article</category>
         <category>CUDA</category>
         <category>AI</category>
@@ -39,7 +39,7 @@
             <link>https://forcheetah.github.io/2025/10/06/tvmByoc02/</link>
             <category>AI</category>
             <category>compile</category>
-            <pubDate>Mon, 06 Oct 2025 16:19:48 +0800</pubDate>
+            <pubDate>Mon, 06 Oct 2025 16:17:22 +0800</pubDate>
             <description><![CDATA[ &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h1 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h1&gt;
 &lt;p&gt;本篇通过举例说明 TVM 切分子图的方法。&lt;/p&gt;
 &lt;p&gt;TVM 切分子图，是将整个图中的部分算子拆分出来，包装为一个函数。TVM 把它称为复合函数。切分子图有很多用处，比如算子融合、跨平台优化、做 layergroup 等。TVM 为子图切分提供了好用的工具，本篇文章将结 &lt;a href=&#34;https://forcheetah.github.io/2025/05/11/tvmByoc01/&#34;&gt;《【BYOC】TVM 添加自定义编译器 ccompiler》&lt;/a&gt;，来介绍一下如何使用 TVM 的工具切分子图，令自定义编译器 ccompiler 支持的子图在 ccompiler 执行，不支持的子图在 CPU 运行的。&lt;/p&gt;

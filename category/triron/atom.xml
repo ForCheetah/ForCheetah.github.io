@@ -3,7 +3,7 @@
     <id>https://forcheetah.github.io</id>
     <title>Пусть этот камень будет более крепким, чем человек • Posts by &#34;triron&#34; category</title>
     <link href="https://forcheetah.github.io" />
-    <updated>2026-06-20T17:06:28.420Z</updated>
+    <updated>2026-06-20T16:58:00.000Z</updated>
     <category term="Article" />
     <category term="CUDA" />
     <category term="AI" />
@@ -108,6 +108,6 @@ GPU 数据加载流程：L1 缓存 → (未命中) → L2 缓存 → (未命中)
 &lt;/body&gt;&lt;/html&gt;</content>
         <category term="AI" />
         <category term="triton" />
-        <updated>2026-06-20T17:06:28.420Z</updated>
+        <updated>2026-06-20T16:58:00.000Z</updated>
     </entry>
 </feed>
