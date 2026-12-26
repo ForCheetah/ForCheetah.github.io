@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2024/12/24/quanti01/</id>
         <title>【量化】连续卷积层首尾量化的可行性</title>

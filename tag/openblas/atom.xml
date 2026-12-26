@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2024/06/27/conv3/</id>
         <title>【im2col】AScend conv accelerate</title>

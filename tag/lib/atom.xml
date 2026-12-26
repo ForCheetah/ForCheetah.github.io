@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2024/05/13/cpplib/</id>
         <title>C语言工程调用Cpp库解决方案</title>

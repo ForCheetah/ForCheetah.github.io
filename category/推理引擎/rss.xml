@@ -33,6 +33,7 @@
         <category>tank</category>
         <category>zatan</category>
         <category>MLIR</category>
+        <category>NPU</category>
         <item>
             <guid isPermalink="true">https://forcheetah.github.io/2024/06/06/engine2/</guid>
             <title>【推理引擎】常见AI推理框架</title>

@@ -33,6 +33,7 @@
         <category>tank</category>
         <category>zatan</category>
         <category>MLIR</category>
+        <category>NPU</category>
         <item>
             <guid isPermalink="true">https://forcheetah.github.io/2025/04/27/Tengine02/</guid>
             <title>【Tengine】推理流程脑图【2】</title>

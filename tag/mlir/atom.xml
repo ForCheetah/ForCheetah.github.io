@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2026/11/29/mlir12/</id>
         <title>【MLIR】Transform Dialect【5】MLIR重建Halide调度</title>

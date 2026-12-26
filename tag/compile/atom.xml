@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2026/12/22/aicompile09/</id>
         <title>【AI编译】NPU 编译器为什么偏爱 NHWC 布局</title>

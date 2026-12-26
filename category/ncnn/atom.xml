@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2025/03/20/ncnn01/</id>
         <title>【NCNN】学习ncnn模型转换</title>

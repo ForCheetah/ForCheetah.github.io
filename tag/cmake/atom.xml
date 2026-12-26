@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2024/06/18/deployTVMPython/</id>
         <title>【TVM】Python脚本实现模型编译和保存</title>

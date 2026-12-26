@@ -30,6 +30,7 @@
     <category term="tank" />
     <category term="zatan" />
     <category term="MLIR" />
+    <category term="NPU" />
     <entry>
         <id>https://forcheetah.github.io/2026/06/21/triton01/</id>
         <title>【Triton】Triton实现矩阵乘</title>

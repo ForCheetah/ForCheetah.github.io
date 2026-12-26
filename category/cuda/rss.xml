@@ -33,6 +33,7 @@
         <category>tank</category>
         <category>zatan</category>
         <category>MLIR</category>
+        <category>NPU</category>
         <item>
             <guid isPermalink="true">https://forcheetah.github.io/2026/02/01/CUDA03/</guid>
             <title>【CUDA C++】GPU内存使用【3】</title>

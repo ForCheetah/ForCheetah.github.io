@@ -33,6 +33,7 @@
         <category>tank</category>
         <category>zatan</category>
         <category>MLIR</category>
+        <category>NPU</category>
         <item>
             <guid isPermalink="true">https://forcheetah.github.io/2024/05/24/category/</guid>
             <title>博客汇总目录</title>
@@ -78,6 +79,9 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2024/05/30/engine1/&#34;&gt;【推理引擎】NCNN 和 Tengine 量化推理逻辑对比&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2026/12/26/engine3/&#34;&gt;一文读懂存算一体 NPU：原理、架构、路线与落地现状&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href=&#34;https://forcheetah.github.io/2025/01/03/quanti01/&#34;&gt;【量化】连续卷积层首尾量化的可行性&lt;/a&gt;&lt;/p&gt;
